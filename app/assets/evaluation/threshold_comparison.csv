@@ -1,0 +1,13 @@
+class,background_fp_default,background_fp_conf030,background_fn_default,background_fn_conf030
+Baton,425,10,2,8
+Plier,2037,21,0,24
+Hammer,255,4,0,2
+Powerbank,719,21,3,11
+Scissors,1580,16,3,33
+Wrench,2138,7,2,18
+Gun,1046,9,3,15
+Bullet,1265,9,3,19
+Sprayer,471,6,2,8
+Handcuffs,196,5,2,2
+Knife,1661,19,5,22
+Lighter,5667,19,14,40

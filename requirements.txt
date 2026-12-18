@@ -1,0 +1,21 @@
+# Deep learning and object detection
+ultralytics==8.4.219
+torch==2.15.0
+torchvision==0.29.2
+
+# Application and interactive components
+streamlit==1.67.0
+streamlit-image-coordinates==0.4.1
+
+# Image processing
+opencv-python==5.1.0.95
+pillow==13.0.0
+
+# Data processing
+pandas==3.1.1
+numpy==2.5.5
+PyYAML==6.0.4
+
+# Visualization
+matplotlib==3.11.2
+plotly==7.2.0

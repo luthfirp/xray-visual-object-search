@@ -1,0 +1,7 @@
+path: dataset/SPXray
+train: images/train
+val: images/val
+test: images/test
+
+nc: 12
+names: ['Baton', 'Plier', 'Hammer', 'Powerbank', 'Scissors', 'Wrench', 'Gun', 'Bullet', 'Sprayer', 'Handcuffs', 'Knife', 'Lighter']

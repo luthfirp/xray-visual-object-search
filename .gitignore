@@ -1,0 +1,39 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Datasets
+/dataset/
+
+# Training and evaluation outputs
+/runs/
+
+# Archived experiments
+/archive/
+
+# Model checkpoints
+*.pt
+
+# Final model
+!/models/spxray_yolo26n_best.pt
+
+# Environment variables and credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log

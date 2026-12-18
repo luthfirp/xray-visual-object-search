@@ -1,0 +1,78 @@
+/* ==========================================
+   GLOBAL STYLING
+========================================== */
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1600px;
+}
+
+/* ==========================================
+   TYPOGRAPHY
+========================================== */
+
+h1 {
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+h2 {
+    font-weight: 600;
+}
+
+h3 {
+    font-weight: 500;
+}
+
+/* ==========================================
+   METRIC CARDS
+========================================== */
+
+[data-testid="stMetric"] {
+    background-color: #151E2E;
+    border: 1px solid #263449;
+    border-radius: 12px;
+    padding: 18px;
+}
+
+/* ==========================================
+   CUSTOM PANELS
+========================================== */
+
+.viewer-placeholder {
+    background-color: #080D16;
+    border: 2px dashed #334155;
+    border-radius: 12px;
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #94A3B8;
+    padding: 24px;
+}
+
+.viewer-placeholder h3 {
+    color: #E2E8F0;
+}
+
+.crop-placeholder {
+    background-color: #080D16;
+    border: 2px dashed #334155;
+    border-radius: 12px;
+    min-height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #94A3B8;
+}
+
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+[data-testid="stSidebar"] {
+    border-right: 1px solid #263449;
+}
